@@ -1,0 +1,7 @@
+experiment,high_snr_db,low_snr_db,scenario,source_only_accuracy_pct,bn_adaptation_accuracy_pct,tent_accuracy_pct
+1,12,0,A,78.25,75.07,72.43
+1,12,0,B,78.25,75.07,74.14
+2,14,2,A,79.89,79.11,76.25
+2,14,2,B,79.89,79.11,79.09
+3,10,-2,A,70.41,64.82,60.61
+3,10,-2,B,70.41,64.82,60.11

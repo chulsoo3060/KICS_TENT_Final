@@ -1,0 +1,10 @@
+# Data, model weights and local credentials
+data/
+checkpoints/
+*.pkl
+*.pth
+*.pt
+.env
+__pycache__/
+.ipynb_checkpoints/
+.venv/

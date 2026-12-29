@@ -1,0 +1,7 @@
+experiment,scenario,high_snr_db,low_snr_db,condition,source_only_accuracy_pct,bn_adaptation_accuracy_pct,tent_accuracy_pct,source_only_entropy_nats,bn_adaptation_entropy_nats,tent_entropy_nats
+1,A,12,0,Continuous,83.4545,81.5455,72.3636,0.2901,0.2996,0.2381
+1,A,12,0,Reset,83.4545,81.5455,81.0000,0.2901,0.2996,0.2894
+2,A,14,2,Continuous,81.7273,79.6364,71.6364,0.2955,0.3039,0.2444
+2,A,14,2,Reset,81.7273,79.6364,79.5455,0.2955,0.3039,0.2936
+3,A,10,-2,Continuous,81.9091,79.7273,69.0909,0.3064,0.3054,0.2497
+3,A,10,-2,Reset,81.9091,79.7273,78.8182,0.3064,0.3054,0.2968
