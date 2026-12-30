@@ -1,0 +1,13 @@
+experiment,scenario,high_snr_db,low_snr_db,method,parameter_reset,optimizer_reset,batch_start,batch_end,samples,recovery_accuracy_pct,recovery_entropy_nats
+1,A,12,0,Continuous TENT,false,false,151,200,1100,72.36,0.2381
+1,A,12,0,Parameter Reset,true,false,151,200,1100,81.18,0.2953
+1,A,12,0,Optimizer Reset,false,true,151,200,1100,71.82,0.2298
+1,A,12,0,Full Reset,true,true,151,200,1100,81.00,0.2894
+2,A,14,2,Continuous TENT,false,false,151,200,1100,71.64,0.2444
+2,A,14,2,Parameter Reset,true,false,151,200,1100,79.55,0.2991
+2,A,14,2,Optimizer Reset,false,true,151,200,1100,71.27,0.2364
+2,A,14,2,Full Reset,true,true,151,200,1100,79.55,0.2936
+3,A,10,-2,Continuous TENT,false,false,151,200,1100,69.09,0.2497
+3,A,10,-2,Parameter Reset,true,false,151,200,1100,78.73,0.3010
+3,A,10,-2,Optimizer Reset,false,true,151,200,1100,69.36,0.2426
+3,A,10,-2,Full Reset,true,true,151,200,1100,78.82,0.2968
